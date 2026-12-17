@@ -1,6 +1,6 @@
 // Supabase 設定：Project URL と Publishable key を設定してください。
 // secret / service_role key は絶対にブラウザ側へ置かないでください。
-const SUPABASE_URL = "https://hbrowxxkdtpptozdaoxm.supabase.co/rest/v1/";
+const SUPABASE_URL = "https://hbrowxxkdtpptozdaoxm.supabase.co";
 const SUPABASE_ANON_KEY = "sb_publishable_7gzeTBnT03BfGuRtP-9VGQ_PO4IHouW";
 
 const DB = { services: "train_services", schedules: "train_schedules", scheduleForeignKey: "train_id" };
